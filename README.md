@@ -1,16 +1,48 @@
-## Hi there 👋
+Hi, I'm Mariel 👋 | QA Manual (Web & Mobile) | Learning Automation
 
-<!--
-**marielgctesting-png/marielgctesting-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Manual QA Engineer with 3+ years of experience testing Web and Mobile applications. I specialize in functional, regression, exploratory and data validation testing, with strong skills in test case design, defect tracking, and API testing using Postman.
+I am currently expanding my technical skills by learning Cypress and Selenium, as I enjoy continuous learning and strengthening my foundation in QA automation.
 
-Here are some ideas to get you started:
+🔧 Tech Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Manual Testing: Functional, Regression, Integration, Exploratory, UAT
+Platforms: Web, Mobile (iOS/Android)
+API Testing: Postman, JSON validation
+Databases: SQL queries, MongoDB (basic)
+Tools: Jira, ClickUp, Trello, Notion
+Version Control: Git (beginner)
+Learning: Cypress, Selenium
+
+🎓 Education & Certifications
+
+MBA – Business Management, UTEL University (Online)
+
+API Testing with Postman – Udemy
+
+Azure DevOps Masterclass – Udemy
+
+Software Testing Masterclass – Udemy
+
+Currently studying Cypress and Selenium (Udemy)
+
+📁 Portfolio
+
+Explore my real QA work here:
+👉 Notion QA Portfolio https://www.notion.so/QA-Portfolio-Mariel-Garc-a-Covarrubias-2aee9428904780a194dee8533b7dca18?source=copy_link 
+(Case studies, test cases, bug reports, regression matrices, workflows & more)
+
+🧠 What I’m currently learning
+
+Cypress fundamentals
+
+Selenium WebDriver basics
+
+Test automation foundations
+
+CI/CD concepts
+
+📫 Contact
+
+📧 lidmarielcovarrubias@gmail.com
+
+🔗 LinkedIn: https://www.linkedin.com/in/marielgarciacovarrubias/?locale=es 
