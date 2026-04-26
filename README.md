@@ -1,6 +1,6 @@
 Hi, I'm Mariel 👋 | QA Manual (Web & Mobile) | Learning Automation
 
-I am a Manual QA Engineer with 3+ years of experience testing Web and Mobile applications. I specialize in functional, regression, exploratory and data validation testing, with strong skills in test case design, defect tracking, and API testing using Postman.
+I am a Manual QA Engineer with experience testing Web and Mobile applications. I specialize in functional, regression, exploratory and data validation testing, with strong skills in test case design, defect tracking, and API testing using Postman.
 I am currently expanding my technical skills by learning Cypress and Selenium, as I enjoy continuous learning and strengthening my foundation in QA automation.
 
 🔧 Tech Skills
